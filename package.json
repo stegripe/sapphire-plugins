@@ -12,6 +12,7 @@
         "url": "https://github.com/stegripe/sapphire-plugins/issues"
     },
     "homepage": "https://docs.stegripe.org",
+    "packageManager": "pnpm@12.31.0",
     "type": "module",
     "scripts": {
         "build": "turbo run build --filter=./packages/* --dangerously-disable-package-manager-check",
