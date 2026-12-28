@@ -12,9 +12,10 @@
         "url": "https://github.com/stegripe/sapphire-plugins/issues"
     },
     "homepage": "https://docs.stegripe.org/modules/_stegripe_pino_logger.html",
-    "main": "dist/index.js",
+    "type": "module",
+    "main": "dist/index.mjs",
     "module": "dist/index.mjs",
-    "types": "dist/index.d.ts",
+    "types": "dist/index.d.mts",
     "scripts": {
         "build": "pnpm clean && pnpm typecheck && tsdown",
         "clean": "rimraf dist/ && rimraf turbo/",
@@ -23,14 +24,8 @@
         "typecheck": "tsc --noEmit"
     },
     "exports": {
-        "import": {
-            "types": "./dist/index.d.mts",
-            "default": "./dist/index.mjs"
-        },
-        "require": {
-            "types": "./dist/index.d.ts",
-            "default": "./dist/index.js"
-        }
+        "types": "./dist/index.d.mts",
+        "import": "./dist/index.mjs"
     },
     "files": ["dist", "package.json"],
     "publishConfig": {
