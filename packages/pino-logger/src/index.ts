@@ -1,1 +1,1 @@
-export * from "./lib/PinoLogger.js";
+export * from "./lib/PinoLogger";

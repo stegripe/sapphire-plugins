@@ -5,7 +5,7 @@ export default defineConfig({
     dts: true,
     sourcemap: true,
     entry: ["src/index.ts"],
-    format: ["esm"],
+    format: ["esm", "cjs"],
     external: [
         "discord.js",
         "@sapphire/framework",

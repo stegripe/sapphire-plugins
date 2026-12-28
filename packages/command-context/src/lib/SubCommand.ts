@@ -1,6 +1,6 @@
 import { type Awaitable, Events } from "@sapphire/framework";
-import { ContextCommand } from "./ContextCommand.js";
-import { type CommandContext } from "./structures/CommandContext.js";
+import { ContextCommand } from "./ContextCommand";
+import { type CommandContext } from "./structures/CommandContext";
 
 export abstract class SubCommand extends ContextCommand {
     public contextRun(ctx: CommandContext): Awaitable<unknown> {

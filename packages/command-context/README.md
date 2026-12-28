@@ -14,17 +14,14 @@
 </div>
 
 ## Description
-
 This plugin is used to handle Message & Interaction Command in a single context. It is used to simplify the process of creating commands that can be used in both Message and Interaction contexts.
 
 ## Features
-
 -   Easy to use
 -   Support for preconditions.
 -   Based on command class.
 
 ## Installation
-
 `@stegripe/command-context` depends on the following packages. Be sure to install these along with this package!
 
 -   [`discord.js`](https://npmjs.com/package/discord.js)
@@ -38,7 +35,6 @@ pnpm install @stegripe/command-context
 ```
 
 ## Usage
-
 ```ts
 import { Command } from "@sapphire/framework";
 import { CommandContext, ContextCommand } from "@stegripe/command-context";
@@ -55,7 +51,7 @@ export class MyCommand extends ContextCommand {
             },
             contextMenuCommand(builder) {
                 return builder.setName(this.name).setType(ApplicationCommandType.Message);
-            },
+            }
         });
     }
 
@@ -68,7 +64,6 @@ export class MyCommand extends ContextCommand {
 ```
 
 ## With Decorators
-
 ```ts
 import { ApplyOptions } from "@sapphire/decorators";
 import { Command } from "@sapphire/framework";
@@ -83,7 +78,7 @@ import { SlashCommandBuilder } from "discord.js";
     },
     contextMenuCommand(builder, opts) {
         return builder.setName(opts.name).setType(ApplicationCommandType.Message);
-    },
+    }
 })
 export class MyCommand extends ContextCommand {
     public async contextRun(ctx: CommandContext): Promise<void> {
